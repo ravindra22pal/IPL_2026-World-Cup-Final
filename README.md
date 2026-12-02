@@ -14,7 +14,7 @@ T20 World Cup 2026 Final Dashboard
 - **SQL / Data Source:** *(Mention PostgreSQL, Oracle SQL, or dataset source if applicable)*
 
 ## 🔍 Key Insights
-- Insight 1: *(Add your key takeaway)*
+- Insight 1: *(Triple Crown" moment—India becoming the first-ever three-time T20 World Cup champions (2007, 2024, 2026))*
 - Insight 2: *(Add your key takeaway)*
 - Insight 3: *(Add your key takeaway)*
 
